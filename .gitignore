@@ -18,3 +18,6 @@ Thumbs.db
 data/*
 !data/README.md
 anaconda*/
+data/*
+!data/README.md
+anaconda*/
